@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energy - Запись на занятие</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+    <header>
+        <a class="logo" href="index.html">⚡ Energy</a>
+
+        <nav>
+            <a href="index.html#home">Главная</a>
+            <a href="index.html#trainings">Тренировки</a>
+            <a href="index.html#schedule">Расписание</a>
+            <a href="trial.html">Запись</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="container">
+            <h1>Запись на пробное занятие</h1>
+
+            <form action="trial.html" method="get">
+
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="phone">Номер телефона</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="+77001234567"
+                       pattern="[+]7[0-9]{10}"
+                       required>
+
+                <label for="training">Направление</label>
+                <select id="training" name="training" required>
+                    <option value="">Выберите тренировку</option>
+                    <option value="strength">Силовые тренировки</option>
+                    <option value="yoga">Йога</option>
+                    <option value="boxing" disabled>Бокс (мест нет)</option>
+                    <option value="cycle">Сайкл</option>
+                    <option value="stretching">Растяжка</option>
+                    <option value="cardio">Кардио</option>
+                </select>
+
+                <fieldset>
+                    <legend>Удобное время</legend>
+
+                    <div>
+                        <input type="radio" id="morning"
+                               name="time" value="morning" required>
+                        <label for="morning">Утро</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="day"
+                               name="time" value="day">
+                        <label for="day">День</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="evening"
+                               name="time" value="evening">
+                        <label for="evening">Вечер</label>
+                    </div>
+                </fieldset>
+
+                <div class="experience">
+                    <input type="checkbox" id="experience"
+                           name="experience" value="yes">
+                    <label for="experience">Есть опыт тренировок</label>
+                </div>
+
+                <label for="comment">Комментарий</label>
+                <textarea id="comment" name="comment" rows="4"></textarea>
+
+                <button type="submit">Записаться</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer id="contacts">
+        <h2>Energy</h2>
+        <p>Город Алматы</p>
+        <p>Телефон: +7 700 123 45 67</p>
+        <p>Почта: energy@example.com</p>
+        <p>© 2026 Energy</p>
+    </footer>
+
+    <a href="#top" class="to-top">↑</a>
+
+</body>
+</html>
